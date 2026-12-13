@@ -69,7 +69,7 @@
   .form{display:grid;gap:3.98cqw;margin-top:5.97cqw}
   .form label{display:grid;gap:2cqw;font-size:3.48cqw;color:var(--sub);font-weight:500}
   .form .two{display:grid;grid-template-columns:1fr 1.6fr;gap:3.98cqw}
-  select,input{font:inherit;font-size:3.98cqw;padding:0 3.98cqw;height:11.94cqw;border-radius:2cqw;border:1px solid var(--line);background:#fff;color:var(--ink);width:100%}input::placeholder{color:var(--cap);opacity:1}input:focus,select:focus{outline:none;border-color:var(--acc)}input.bad,select.bad{border-color:#B4441A}
+  select,input{font:inherit;font-size:3.98cqw;padding:0 3.98cqw;height:11.94cqw;border-radius:2cqw;border:1px solid var(--line);background:#fff;color:var(--ink);width:100%}input::placeholder{color:var(--cap);opacity:1}select{-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232E2B27' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 3.98cqw center;background-size:4.5cqw;padding-right:10.5cqw}input:focus,select:focus{outline:none;border-color:var(--acc)}input.bad,select.bad{border-color:#B4441A}
   .form .two2{display:grid;grid-template-columns:1fr 1fr;gap:3.98cqw}.unit{position:relative;display:block}.unit i{position:absolute;right:3.6cqw;top:50%;transform:translateY(-50%);font-style:normal;color:var(--cap);font-size:3.4cqw;pointer-events:none}.unit input{padding-right:11cqw}input[type=number]{-moz-appearance:textfield}input::-webkit-inner-spin-button,input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}.err{color:#B4441A;font-size:3.48cqw;min-height:4cqw;margin-top:2cqw}
   /* camera (dark) */
   .kiosk[data-view=camera]{background:#1D1B19}
@@ -629,11 +629,11 @@ const LATIN_N={TE:'Taeeum',SE:'Soeum',SY:'Soyang',TY:'Taeyang'};
 const shade=(hex,k)=>rgbStr(mixRGB(hex2rgb(hex),[46,43,39],k));
 const KT={
  ko:{desc:{TY:'열이 위로 오르고 활동적인 편이에요.',TE:'든든하고 몸에 잘 쌓아 두는 편이에요.',SY:'몸에 열이 많고 빠른 편이에요.',SE:'몸이 차고 소화가 섬세한 편이에요.'},born:'타고난 기운',keepL:'지켜야 할 기운',keep:{TY:'흡취지기 · 안으로 모아요',TE:'호산지기 · 밖으로 흩어요',SY:'음청지기 · 아래로 식혀요',SE:'양난지기 · 위로 데워요'},ratio:'체질 비율',signal:'몸의 신호',sig:['열','소화','땀','에너지'],scan1:'나에게 맞는',scan2:'서울 웰니스 코스 보기',
-   introH:'나의 체질을\n알아볼까요?',introS:'4가지 체질 중 하나를 찾아드려요',start:'시작하기',skip:'건너뛰기',infoH:'나에 대해 알려 주세요',infoS:'키·몸무게(BMI)와 얼굴 분석, 문진을 함께 종합해 체질을 판단해요. 입력한 정보는 어디에도 저장되지 않아요.',hL:'키',wL:'몸무게',needHW:'입력한 정보에 오류가 있어요. 다시 입력해 주세요.',phName:'예) 김디딤',phAge:'예) 27',phH:'예) 165',phW:'예) 58',
+   introH:'나의 체질을\n알아볼까요?',introS:'4가지 체질 중 하나를 찾아드려요',start:'시작하기',next:'다음으로',skip:'건너뛰기',infoH:'나에 대해 알려 주세요',infoS:'키·몸무게(BMI)와 얼굴 분석, 문진을 함께 종합해 체질을 판단해요. 입력한 정보는 어디에도 저장되지 않아요.',hL:'키',wL:'몸무게',needHW:'입력한 정보에 오류가 있어요. 다시 입력해 주세요.',phName:'예) 김디딤',phAge:'예) 27',phH:'예) 165',phW:'예) 58',
    camH:'얼굴과 어깨를 맞춰 주세요',camS:'안경·모자를 벗어 주세요',auto:'자동 촬영',retake:'다시',alt:'카메라가 안 되면',
    print1:'카드를 출력하면 QR이 함께 담겨요',print2:'휴대폰으로 찍으면 모바일 웹에서 코스를 볼 수 있어요',print:'출력하기',course:'다시하기',srcH:'이렇게 종합했어요',srcQ:'자가진단 문진',srcB:'체형',srcF:'AI 얼굴 분석',faceOK:'68개 특징점',faceNo:'얼굴을 찾지 못해 제외했어요',defName:'디딤이'},
  en:{desc:{TY:'Heat rises upward and you tend to be active.',TE:'Sturdy, and your body stores energy well.',SY:'You run hot and tend to be quick.',SE:'Your body runs cool and digestion is delicate.'},born:'Born with',keepL:'Keep',keep:{TY:'Inhaling & Gathering Qi · inward',TE:'Exhaling & Dispersing Qi · outward',SY:'Cool & Clear Yin Qi · downward',SE:'Warm Yang Qi · upward'},ratio:'Type ratio',signal:'Body signal',sig:['Heat','Digestion','Sweat','Energy'],scan1:'Find a Seoul wellness',scan2:'course that fits me',
-   introH:'Shall we find\nyour constitution?',introS:'We’ll find one of four constitutions for you',start:'Start',skip:'Skip',infoH:'Tell us about you',infoS:'Height and weight are used to judge your body type (BMI). Nothing you enter is stored.',hL:'Height',wL:'Weight',needHW:'Some information is incorrect. Please enter it again.',phName:'e.g. Alex Kim',phAge:'e.g. 27',phH:'e.g. 170',phW:'e.g. 65',
+   introH:'Shall we find\nyour constitution?',introS:'We’ll find one of four constitutions for you',start:'Start',next:'Next',skip:'Skip',infoH:'Tell us about you',infoS:'Height and weight are used to judge your body type (BMI). Nothing you enter is stored.',hL:'Height',wL:'Weight',needHW:'Some information is incorrect. Please enter it again.',phName:'e.g. Alex Kim',phAge:'e.g. 27',phH:'e.g. 170',phW:'e.g. 65',
    camH:'Line up your face and shoulders',camS:'Please take off glasses and hats',auto:'Auto capture',retake:'Retry',alt:'Camera not working?',
    print1:'Your printed card includes a QR code',print2:'Scan it with your phone to see courses on the mobile web',print:'Print card',course:'Try again',srcH:'How we combined',srcQ:'Questionnaire',srcB:'Body type',srcF:'AI face analysis',faceOK:'68 landmarks',faceNo:'No face found · excluded',defName:'DIDIM'}};
 const CT=l=>{const e=KT.en,k=KT[l]||{};return {...e,...k,desc:{...e.desc,...(k.desc||{})},keep:{...e.keep,...(k.keep||{})}};};
@@ -743,10 +743,10 @@ const app={
   /* ---- 01 intro ---- */
   renderIntro(){this.view('intro');const tr=this.tr,K=this.kt,p=$('panel');
     p.innerHTML=`<div class="hero"><div class="lvid"><video id="logoVid" src="${LOGO_VID}" autoplay muted loop playsinline></video></div><h2>${esc(K.introH).replace('\n','<br>')}</h2><p>${esc(K.introS)}</p></div>
-      <div class="col"><button class="btn primary" id="go">${esc(K.start)}</button><button class="btn outline" id="skip">${esc(K.skip)}</button></div>`;
+      <div class="col"><button class="btn primary" id="go">${esc(K.start)}</button></div>`;
     const lv=$('logoVid');if(lv){lv.muted=true;lv.play().catch(()=>{});}
     $('go').onclick=()=>{this.phase='info';this.render();};
-    $('skip').onclick=()=>{this.user={name:K.defName,age:'27',cc:'KR',h:'165',w:'58'};setBMI(165,58);this.toCamera();};},
+    },
   /* ---- info ---- */
   renderInfo(){this.view('info');this.phIdx=0;const u=this.tr.ui,K=this.kt,p=$('panel');
     const codes=[...CC_TOP,...CC_ALL.filter(c=>!CC_TOP.includes(c)).sort((a,b)=>regionName(a,this.lang).localeCompare(regionName(b,this.lang),this.lang))];
@@ -759,7 +759,7 @@ const app={
         <label>${esc(K.wL)}<span class="unit"><input id="fW" type="number" min="25" max="250" inputmode="decimal" placeholder="${esc(K.phW)}" value="${esc(this.user.w)}"><i>kg</i></span></label></div>
         <label>${esc(u.lang)}<select id="fLang">${LANGS.map(([c,n])=>`<option value="${c}" ${c===this.lang?'selected':''}>${n}</option>`).join('')}</select></label>
       </div><div class="err" id="fErr"></div>
-      <div class="col"><button class="btn primary" id="go">${esc(u.start)}</button></div>`;
+      <div class="col"><button class="btn primary" id="go">${esc(K.next)}</button></div>`;
     if(!this.user.cc)$('fCC').value=CC_TOP[0];
     const keep=()=>{this.user.name=$('fName').value.trim();this.user.age=$('fAge').value.trim();this.user.cc=$('fCC').value;this.user.h=$('fH').value.trim();this.user.w=$('fW').value.trim();};
     $('fName').oninput=keep;$('fAge').oninput=keep;$('fH').oninput=keep;$('fW').oninput=keep;
