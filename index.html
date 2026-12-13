@@ -116,15 +116,15 @@
   .pfront{position:relative;width:100%;aspect-ratio:690/1035;border-radius:calc(40cqw/6.9);overflow:hidden;container-type:inline-size;direction:ltr;box-shadow:0 3cqw 8cqw rgba(46,43,39,.12)}
   .pc-vis{position:absolute;left:0;right:0;top:0;height:79%;touch-action:none;cursor:grab;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 100%);mask-image:linear-gradient(180deg,#000 60%,transparent 100%)}
   .pc-vis canvas{display:block;width:100%!important;height:100%!important}
-  .pc-logo{position:absolute;right:calc(40cqw/6.9);top:calc(40cqw/6.9);z-index:2}.pc-logo canvas{height:calc(20cqw/6.9)!important;width:auto!important;display:block}
-  .pc-txt{position:absolute;left:calc(40cqw/6.9);right:calc(40cqw/6.9);bottom:calc(36cqw/6.9);z-index:2}
-  .pc-k{font-family:'Lexend';font-weight:500;font-size:calc(25cqw/6.9);letter-spacing:.1em;line-height:1.5}
+  .pc-logo{position:absolute;right:calc(52cqw/6.9);top:calc(51cqw/6.9);z-index:2}.pc-logo canvas{height:calc(31cqw/6.9)!important;width:auto!important;display:block}
+  .pfront .pc-txt,.pfront .pc-txt *{font-family:'Lexend','Pretendard',sans-serif}.pc-txt{position:absolute;left:calc(52cqw/6.9);right:calc(52cqw/6.9);bottom:calc(46cqw/6.9);z-index:2}
+  .pc-k{font-family:'Lexend';font-weight:500;font-size:calc(32cqw/6.9);letter-spacing:.1em;line-height:1.5}
   .pc-k .dash{opacity:.7;margin:0 .4em}.pc-k em{font-style:normal;font-family:'Pretendard';letter-spacing:.1em}
-  .pc-type{font-weight:700;font-size:calc(88cqw/6.9);line-height:1.2;letter-spacing:-.03em;color:#2E2B27}
-  .pc-desc{font-size:calc(25cqw/6.9);color:#6B655B;line-height:1.5;margin-top:calc(12cqw/6.9);white-space:nowrap}.pc-desc.k2{margin-top:calc(6cqw/6.9)}.pc-desc .lb{display:inline-block;min-width:calc(120cqw/6.9);font-size:calc(18cqw/6.9);font-weight:500;color:var(--ink);opacity:.75}
+  .pc-type{font-weight:700;font-size:calc(112cqw/6.9);line-height:1.2;letter-spacing:-.03em;color:#2E2B27}
+  .pc-desc{font-size:calc(32cqw/6.9);color:#6B655B;line-height:1.5;margin-top:calc(12cqw/6.9);white-space:nowrap}.pc-desc.k2{margin-top:calc(6cqw/6.9)}.pc-desc .lb{display:inline-block;min-width:calc(120cqw/6.9);font-size:calc(18cqw/6.9);font-weight:500;color:var(--ink);opacity:.75}
   .pc-hr{height:calc(1.5cqw/6.9);margin-top:calc(22cqw/6.9)}
   .pc-foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:calc(14cqw/6.9)}
-  .pc-name{font-size:calc(34cqw/6.9);font-weight:400;line-height:1.5;color:#2E2B27}.pc-slogan{font-family:'Lexend';font-size:calc(18cqw/6.9);color:#6B655B;letter-spacing:0;line-height:1.5}
+  .pc-name{font-size:calc(44cqw/6.9);font-weight:500;line-height:1.5;color:#2E2B27}.pc-slogan{font-family:'Lexend';font-size:calc(23cqw/6.9);color:#6B655B;letter-spacing:0;line-height:1.5}
   .modal{position:absolute;inset:0;background:#000b;display:none;align-items:center;justify-content:center;z-index:9;padding:6cqw;flex-direction:column}
   .modal.on{display:flex}
   .modal .in{background:var(--bg);border-radius:4cqw;padding:4cqw;width:100%;max-height:92%;overflow:auto}
@@ -628,11 +628,11 @@ const UIC={TY:'#8C7DB6',TE:'#D38E5C',SY:'#6C8DB0',SE:'#D08896'};
 const LATIN_N={TE:'Taeeum',SE:'Soeum',SY:'Soyang',TY:'Taeyang'};
 const shade=(hex,k)=>rgbStr(mixRGB(hex2rgb(hex),[46,43,39],k));
 const KT={
- ko:{desc:{TY:'열이 위로 오르고 활동적인 편이에요.',TE:'든든하고 몸에 잘 쌓아 두는 편이에요.',SY:'몸에 열이 많고 빠른 편이에요.',SE:'몸이 차고 소화가 섬세한 편이에요.'},born:'타고난 기운',keepL:'지켜야 할 기운',keep:{TY:'흡취지기 · 안으로 모아요',TE:'호산지기 · 밖으로 흩어요',SY:'음청지기 · 아래로 식혀요',SE:'양난지기 · 위로 데워요'},ratio:'체질 비율',signal:'몸의 신호',sig:['열','소화','땀','에너지'],scan1:'나에게 맞는',scan2:'서울 웰니스 코스 보기',
+ ko:{desc:{TY:'열이 위로 오르고 활동적인 편이에요.',TE:'든든하고 몸에 잘 쌓아 두는 편이에요.',SY:'몸에 열이 많고 빠른 편이에요.',SE:'몸이 차고 소화가 섬세한 편이에요.'},born:'타고난 기운',keepL:'지켜야 할 기운',keep:{TY:'흡취지기 · 안으로 모아요',TE:'호산지기 · 밖으로 흩어요',SY:'음청지기 · 아래로 식혀요',SE:'양난지기 · 위로 데워요'},ratio:'체질 비율',ratioCap:'TYPE RATIO',sigCap:'BODY SIGNAL',bi:true,signal:'몸의 신호',sig:['열','소화','땀','에너지'],scan1:'나에게 맞는',scan2:'서울 웰니스 코스 보기',
    introH:'나의 체질을\n알아볼까요?',introS:'4가지 체질 중 하나를 찾아드려요',start:'시작하기',next:'다음으로',skip:'건너뛰기',infoH:'나에 대해 알려 주세요',infoS:'키·몸무게(BMI)와 얼굴 분석, 문진을 함께 종합해 체질을 판단해요. 입력한 정보는 어디에도 저장되지 않아요.',hL:'키',wL:'몸무게',needHW:'입력한 정보에 오류가 있어요. 다시 입력해 주세요.',phName:'예) 김디딤',phAge:'예) 27',phH:'예) 165',phW:'예) 58',
    camH:'얼굴과 어깨를 맞춰 주세요',camS:'안경·모자를 벗어 주세요',auto:'자동 촬영',retake:'다시',alt:'카메라가 안 되면',
    print1:'카드를 출력하면 QR이 함께 담겨요',print2:'휴대폰으로 찍으면 모바일 웹에서 코스를 볼 수 있어요',print:'출력하기',course:'다시하기',srcH:'이렇게 종합했어요',srcQ:'자가진단 문진',srcB:'체형',srcF:'AI 얼굴 분석',faceOK:'68개 특징점',faceNo:'얼굴을 찾지 못해 제외했어요',defName:'디딤이'},
- en:{desc:{TY:'Heat rises upward and you tend to be active.',TE:'Sturdy, and your body stores energy well.',SY:'You run hot and tend to be quick.',SE:'Your body runs cool and digestion is delicate.'},born:'Born with',keepL:'Keep',keep:{TY:'Inhaling & Gathering Qi · inward',TE:'Exhaling & Dispersing Qi · outward',SY:'Cool & Clear Yin Qi · downward',SE:'Warm Yang Qi · upward'},ratio:'Type ratio',signal:'Body signal',sig:['Heat','Digestion','Sweat','Energy'],scan1:'Find a Seoul wellness',scan2:'course that fits me',
+ en:{desc:{TY:'Heat rises upward and you tend to be active.',TE:'Sturdy, and you store energy well.',SY:'You run hot and tend to be quick.',SE:'Your body runs cool and digestion is delicate.'},born:'Born with',keepL:'Keep',keep:{TY:'Inhaling & Gathering Qi · inward',TE:'Exhaling & Dispersing Qi · outward',SY:'Cool & Clear Yin Qi · downward',SE:'Warm Yang Qi · upward'},ratio:'Type Ratio',ratioCap:'BY TYPE',sigCap:'HOW YOU FEEL',bi:false,signal:'Body Signal',sig:['Heat','Digestion','Sweat','Energy'],scan1:'See your Seoul',scan2:'wellness course',
    introH:'Shall we find\nyour constitution?',introS:'We’ll find one of four constitutions for you',start:'Start',next:'Next',skip:'Skip',infoH:'Tell us about you',infoS:'Height and weight are used to judge your body type (BMI). Nothing you enter is stored.',hL:'Height',wL:'Weight',needHW:'Some information is incorrect. Please enter it again.',phName:'e.g. Alex Kim',phAge:'e.g. 27',phH:'e.g. 170',phW:'e.g. 65',
    camH:'Line up your face and shoulders',camS:'Please take off glasses and hats',auto:'Auto capture',retake:'Retry',alt:'Camera not working?',
    print1:'Your printed card includes a QR code',print2:'Scan it with your phone to see courses on the mobile web',print:'Print card',course:'Try again',srcH:'How we combined',srcQ:'Questionnaire',srcB:'Body type',srcF:'AI face analysis',faceOK:'68 landmarks',faceNo:'No face found · excluded',defName:'DIDIM'}};
@@ -841,12 +841,12 @@ const app={
     const c=CARDC[d],K=this.kt;
     $('cardWrap').innerHTML=`<div class="pfront" style="background:linear-gradient(180deg,${c} 0%,${lighten(c,.3)} 38%,${lighten(c,.75)} 60%,#FFFFFF 78%,#FFFFFF 100%)">
       <div class="pc-vis" id="pcVis"></div><div class="pc-logo" id="pcLogo"></div>
-      <div class="pc-txt"><div class="pc-k" style="color:${shade(UIC[d],.72)}">${LATIN[d]} <span class="dash">—</span><em>${esc(tr.types[d][1])}</em></div>
+      <div class="pc-txt"><div class="pc-k" style="color:${shade(UIC[d],.66)}">${LATIN[d]} <span class="dash">—</span><em>${esc(tr.types[d][1])}</em></div>
       <div class="pc-type">${esc(tr.types[d][0])}</div>
       <div class="pc-desc">${esc(K.desc[d])}</div>
-      <div class="pc-hr" style="background:${TINT90[d]}"></div>
+      <div class="pc-hr" style="background:${lighten(UIC[d],.55)}"></div>
       <div class="pc-foot"><span class="pc-name">${esc(this.user.name)}</span><span class="pc-slogan">Know me, Step into Seoul</span></div></div></div>`;
-    $('pcLogo').appendChild(logoCanvas(20,'#ffffff'));
+    $('pcLogo').appendChild(logoCanvas(31,'#ffffff'));
     const vis=$('pcVis');this.g3=make3D(vis,m,this.patchC);
     if(!this.g3){const cv=document.createElement('canvas');cv.width=cv.height=600;cv.style.cssText='width:100%;height:100%;display:block';vis.appendChild(cv);const mo=new Morph(cv);mo.setSource(m);this.fallMo=mo;this.fallT0=performance.now();}
   },
@@ -859,47 +859,47 @@ const app={
     $('save').onclick=async()=>{const c=await this.makeCard();saveFile(`DIDIM_${LATIN[d]}_${this.user.name||'card'}.png`,()=>new Promise(res=>c.toBlob(res,'image/png')),c.toDataURL('image/png'));};
     $('course').onclick=()=>{if(this.g3){this.g3.stop();this.g3=null;}this.ans=[];this.tb=null;this.user={name:'',age:'',cc:'',h:'',w:''};this.phase='intro';this.render();};},
   async makeCard(backOnly){
-    try{await Promise.all(['700 64px Pretendard','500 34px Pretendard','400 25px Pretendard','600 18px Lexend','500 25px Lexend','400 18px Lexend'].map(f=>document.fonts.load(f)));}catch(_){}
+    try{await Promise.all(['700 64px Pretendard','500 34px Pretendard','400 25px Pretendard','700 80px Pretendard','600 18px Lexend','600 22px Lexend','500 25px Lexend','400 18px Lexend','400 22px Lexend'].map(f=>document.fonts.load(f)));}catch(_){}
     const m=this.model,d=m.dominant,col=UIC[d],ccol=CARDC[d],tr=this.tr,tt=tr.types[d],K=this.kt;
     const Z=2,CW=690,CH=1035,G=40,W=backOnly?CW*Z+G*2:CW*Z*2+G*3,H=CH*Z+G*2,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
-    const P='Pretendard, "Noto Sans CJK KR", sans-serif',L='Lexend, Pretendard, sans-serif',INK='#2E2B27',SUB='#6B655B',CAP='#A39C91';
+    const P='Lexend, Pretendard, "Noto Sans CJK KR", sans-serif',L='Lexend, Pretendard, sans-serif',INK='#2E2B27',SUB='#6B655B',CAP='#A39C91';
     const F=(w,s,f,sp)=>{g.font=`${w} ${s}px ${f}`;try{g.letterSpacing=(sp||0)*s+'px';}catch(_){}};
-    g.fillStyle='#F4F2EE';g.fillRect(0,0,W,H);
+    g.fillStyle='#F6F6F6';g.fillRect(0,0,W,H);const DK=shade(UIC[d],.66),hsl2=(h)=>{const f=n=>{const k=(n+h/30)%12,a=1*Math.min(.94,1-.94);return Math.round(255*(.94-a*Math.max(-1,Math.min(k-3,9-k,1))));};return `rgb(${f(0)},${f(8)},${f(4)})`;},QBG={TE:hsl2(24),TY:hsl2(256),SY:hsl2(211),SE:hsl2(348)}[d];
     const front=(ox,oy)=>{g.save();g.translate(ox,oy);g.scale(Z,Z);g.beginPath();g.roundRect(0,0,CW,CH,40);g.clip();
       const gr=g.createLinearGradient(0,0,0,CH);gr.addColorStop(0,ccol);gr.addColorStop(.38,lighten(ccol,.3));gr.addColorStop(.6,lighten(ccol,.75));gr.addColorStop(.78,'#FFFFFF');gr.addColorStop(1,'#FFFFFF');g.fillStyle=gr;g.fillRect(0,0,CW,CH);
       const src=this.g3?this.g3.snapshot():$('pcVis').querySelector('canvas');
       if(src){const VH=820,tc=document.createElement('canvas');tc.width=CW*Z;tc.height=VH*Z;const t2=tc.getContext('2d');const s=Math.max(tc.width/src.width,tc.height/src.height),dw=src.width*s,dh=src.height*s;t2.drawImage(src,(tc.width-dw)/2,(tc.height-dh)/2,dw,dh);
         t2.globalCompositeOperation='destination-in';const mg=t2.createLinearGradient(0,0,0,tc.height);mg.addColorStop(0,'#000');mg.addColorStop(.6,'#000');mg.addColorStop(1,'rgba(0,0,0,0)');t2.fillStyle=mg;t2.fillRect(0,0,tc.width,tc.height);g.drawImage(tc,0,0,CW,VH);}
-      drawLogo(g,CW-40-78,40,20,'#fff');
-      F(500,25,L,.1);g.fillStyle=shade(UIC[d],.72);const k1=LATIN[d]+'  —  ';g.fillText(k1,40,676);const kw=g.measureText(k1).width;F(500,25,P,.1);g.fillText(tt[1],40+kw,676);
-      let fs=88;F(700,fs,P,-.03);while(g.measureText(tt[0]).width>CW-80&&fs>44){fs-=4;F(700,fs,P,-.03);}g.fillStyle=INK;g.fillText(tt[0],37,786);
+      drawLogo(g,CW-52-Math.round(31*LOGO_W/LOGO_H),51,31,'#fff');
+      F(500,32,L,.1);g.fillStyle=DK;const k1=LATIN[d]+'  —  ';g.fillText(k1,52,678);const kw=g.measureText(k1).width;F(500,32,P,.1);g.fillText(tt[1],52+kw,678);
+      let fs=112;F(700,fs,P,-.03);while(g.measureText(tt[0]).width>CW-104&&fs>44){fs-=4;F(700,fs,P,-.03);}g.fillStyle=INK;g.fillText(tt[0],46,794);
       const lab=(t,v,y)=>{F(500,18,P,-.01);g.fillStyle=shade(col,.35);const lw=Math.max(g.measureText(K.born).width,g.measureText(K.keepL).width)+18;g.fillText(t,50,y);F(400,23,P,-.02);g.fillStyle=SUB;g.fillText(v,50+lw,y);};
-      F(400,25,P,-.02);g.fillStyle=SUB;g.fillText(K.desc[d],40,862);
-      g.fillStyle=TINT90[d];g.fillRect(40,912,CW-80,1.5);
-      F(400,34,P,-.02);g.fillStyle=INK;g.fillText(this.user.name,40,976);F(400,18,L);g.fillStyle=SUB;g.textAlign='right';g.fillText('Know me, Step into Seoul',CW-40,976);g.textAlign='left';
+      F(400,32,P,-.02);g.fillStyle=SUB;let df=32;while(g.measureText(K.desc[d]).width>CW-104&&df>20){df-=1;F(400,df,P,-.02);}g.fillText(K.desc[d],52,870);
+      g.fillStyle=lighten(UIC[d],.55);g.fillRect(52,920,CW-104,1.5);
+      F(500,44,P,-.02);g.fillStyle=INK;g.fillText(this.user.name,52,980);F(400,23,L);g.fillStyle=SUB;g.textAlign='right';g.fillText('Know me, Step into Seoul',CW-52,980);g.textAlign='left';
       g.restore();};
     const back=(ox,oy)=>{g.save();g.translate(ox,oy);g.scale(Z,Z);g.beginPath();g.roundRect(0,0,CW,CH,40);g.clip();g.fillStyle='#FFFFFF';g.fillRect(0,0,CW,CH);
       const R=CW-50,dt=new Date(),ds=`${dt.getFullYear()}. ${String(dt.getMonth()+1).padStart(2,'0')}. ${String(dt.getDate()).padStart(2,'0')}`;
-      F(600,18,L,.14);g.fillStyle=SUB;g.fillText('PROFILE',50,77);F(400,18,L);g.textAlign='right';g.fillText(ds,R,77);g.textAlign='left';
-      let fs=64;F(700,fs,P,-.03);while(g.measureText(this.user.name).width>CW-100&&fs>32){fs-=4;F(700,fs,P,-.03);}g.fillStyle=INK;g.fillText(this.user.name,48,175);
-      F(400,22,P,-.02);const pill=`${tt[0]}   ·   ${LATIN_N[d]}`,pw=g.measureText(pill).width+64;g.fillStyle=TINT90[d];g.beginPath();g.roundRect(50,205,pw,48,24);g.fill();
-      g.fillStyle=col;g.beginPath();g.arc(74,229,7,0,TAU);g.fill();g.fillStyle=shade(col,.45);g.fillText(pill,92,237);
-      const sec=(a,b,y)=>{F(500,20,P,-.02);g.fillStyle=INK;g.fillText(a,50,y);F(400,15,L,.14);g.fillStyle=CAP;g.textAlign='right';g.fillText(b,R,y);g.textAlign='left';};
-      sec(K.ratio,'TYPE RATIO',323);
+      F(600,22,L,.14);g.fillStyle=SUB;g.fillText('PROFILE',50,77);F(400,22,L);g.textAlign='right';g.fillText(ds,R,77);g.textAlign='left';
+      let fs=80;F(600,fs,P,-.02);while(g.measureText(this.user.name).width>CW-100&&fs>32){fs-=4;F(600,fs,P,-.02);}g.fillStyle=INK;g.fillText(this.user.name,47,175);
+      F(K.bi?400:500,26,P,-.01);const pill=K.bi?`${tt[0]}   ·   ${LATIN_N[d]}`:LATIN_N[d],pw=g.measureText(pill).width+64;g.fillStyle=lighten(UIC[d],.85);g.beginPath();g.roundRect(50,201,pw+6,56,28);g.fill();
+      g.fillStyle=col;g.beginPath();g.arc(76,229,7,0,TAU);g.fill();g.fillStyle=DK;g.fillText(pill,96,239);
+      const sec=(a,b,y)=>{F(500,24,P,-.02);g.fillStyle=INK;g.fillText(a,50,y);F(400,17,L,.14);g.fillStyle=CAP;g.textAlign='right';g.fillText(b,R,y);g.textAlign='left';};
+      sec(K.ratio,K.ratioCap,323);
       const ord=[...ORDER].sort((a,b)=>m.shares[b]-m.shares[a]),bw=R-50,gap=3,live=ord.filter(t=>m.shares[t]>.005);let bx=50;const tot=bw-gap*(live.length-1);
       g.save();g.beginPath();g.roundRect(50,354,bw,16,8);g.clip();live.forEach(t=>{const w=tot*m.shares[t];g.fillStyle=UIC[t];g.fillRect(bx,354,w,16);bx+=w+gap;});g.restore();
       ord.forEach((t,i)=>{const cx=i%2?348:50,cr=i%2?R:300,cy=i<2?420:468;g.fillStyle=UIC[t];g.beginPath();g.arc(cx+5,cy-7,5,0,TAU);g.fill();
-        F(400,20,P,-.02);g.fillStyle=i===0?INK:SUB;if(i===0)F(500,20,P,-.02);g.fillText(tr.types[t][0],cx+24,cy);F(i===0?600:400,20,L);g.fillStyle=INK;g.textAlign='right';g.fillText(Math.round(m.shares[t]*100)+'%',cr,cy);g.textAlign='left';});
+        F(400,24,P,-.02);g.fillStyle=i===0?INK:SUB;if(i===0)F(500,24,P,-.02);g.fillText(tr.types[t][0],cx+24,cy);F(i===0?600:400,24,L);g.fillStyle=i===0?INK:SUB;g.textAlign='right';g.fillText(Math.round(m.shares[t]*100)+'%',cr,cy);g.textAlign='left';});
       g.fillStyle='#DCD6CB';g.fillRect(50,497,bw,1);
-      sec(K.signal,'BODY SIGNAL',546);
+      sec(K.signal,K.sigCap,546);
       const EN=['Heat','Digestion','Sweat','Energy'];
-      this.sig.forEach((v,i)=>{const y=605+i*48;F(400,20,P,-.02);g.fillStyle=INK;g.fillText(K.sig[i],50,y);F(400,18,L);g.fillStyle=CAP;g.fillText(EN[i],142,y);
+      this.sig.forEach((v,i)=>{const y=606+i*48;F(400,24,P,-.02);g.fillStyle=INK;g.fillText(K.sig[i],50,y);if(K.bi){F(400,22,L);g.fillStyle=CAP;g.fillText(EN[i],142,y);}
         const n=Math.max(1,Math.min(5,Math.round(v*4)+1));for(let s=0;s<5;s++){g.fillStyle=s<n?col:'#E7E2D9';g.beginPath();g.roundRect(R-5*40+4+s*40,y-9,36,8,4);g.fill();}});
-      g.fillStyle=TINT90[d];g.beginPath();g.roundRect(50,780,bw,203,24);g.fill();g.fillStyle='#fff';g.beginPath();g.roundRect(76,805,152,152,14);g.fill();
+      g.fillStyle=QBG;g.beginPath();g.roundRect(50,780,bw,203,24);g.fill();g.fillStyle='#fff';g.beginPath();g.roundRect(76,805,152,152,14);g.fill();
       const url=`didim.kr/r/${LATIN[d].toLowerCase()}`;
       if(window.qrcode){const q=qrcode(0,'M');q.addData('https://'+url);q.make();const n=q.getModuleCount(),cs=128/n;g.fillStyle=INK;for(let r=0;r<n;r++)for(let cc=0;cc<n;cc++)if(q.isDark(r,cc))g.fillRect(88+cc*cs,817+r*cs,cs+.3,cs+.3);}
-      F(600,15,L,.16);g.fillStyle=shade(col,.45);g.fillText('SCAN',260,827);F(700,24,P,-.02);g.fillStyle=INK;g.fillText(K.scan1,260,867);g.fillText(K.scan2,260,902);
-      F(400,18,L);g.fillStyle=shade(col,.3);g.fillText(url,260,955);
+      F(600,18,L,.16);g.fillStyle=DK;g.fillText('SCAN',260,828);F(K.bi?700:600,29,P,-.02);g.fillStyle=INK;g.fillText(K.scan1,260,870);g.fillText(K.scan2,260,914);
+      F(400,20,L);g.fillStyle=DK;g.fillText(url,260,956);
       g.restore();};
     if(backOnly)back(G,G);else{front(G,G);back(G*2+CW*Z,G);}
     return c;},
